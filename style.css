@@ -1,0 +1,269 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #e6d6c3;
+    font-family: Arial, sans-serif;
+    color: #30251f;
+}
+
+.grid-kontejner {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: auto auto auto auto auto;
+    gap: 10px;
+    background-color: #c5aa8e;
+}
+
+.zaglavlje {
+    grid-row: 1/2;
+    grid-column: 1/5;
+    background-color: #5b3825;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 5%;
+    position: relative;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+}
+
+nav {
+    width: 55%;
+}
+
+ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline-block;
+    width: 24%;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    padding: 8px;
+    text-align: center;
+    background-color: #927052;
+}
+
+a:hover {
+    background-color: #e5c7a5;
+    color: black;
+}
+
+#checkbox, .meni-dugme {
+    display: none;
+}
+
+.glavni {
+    grid-row: 2/4;
+    grid-column: 1/4;
+    background-color: #f0e5d8;
+    padding: 20px;
+}
+
+.glavni h1 {
+    background-color: #d6b895;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.glavni img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.glavni p {
+    margin-top: 15px;
+    text-align: justify;
+}
+
+.sa-strane {
+    grid-row: 2/4;
+    grid-column: 4/5;
+    background-color: #d9c2a8;
+    padding: 15px;
+}
+
+.sa-strane h2, .vrste h2, .espresso h2, .preporuke h2 {
+    background-color: #b68b65;
+    padding: 8px;
+    margin-bottom: 12px;
+}
+
+.sa-strane img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.sa-strane p {
+    margin-bottom: 10px;
+    text-align: justify;
+}
+
+.vrste {
+    grid-row: 4/5;
+    grid-column: 1/5;
+    background-color: #eee1d1;
+    padding: 20px;
+}
+
+.kava-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.kava {
+    background-color: #d6c0a8;
+    padding: 10px;
+}
+
+.kava img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+}
+
+.kava h3 {
+    margin: 8px 0;
+}
+
+.espresso {
+    grid-row: 5/6;
+    grid-column: 1/3;
+    background-color: #c9ad91;
+    padding: 20px;
+}
+
+.espresso p {
+    margin-bottom: 10px;
+}
+
+.espresso ul {
+    margin-left: 20px;
+}
+
+.preporuke {
+    grid-row: 5/6;
+    grid-column: 3/5;
+    background-color: #e8d8c6;
+    padding: 20px;
+}
+
+.preporuke p {
+    margin: 12px 0;
+}
+
+.podnozje {
+    grid-row: 6/7;
+    grid-column: 1/5;
+    background-color: #5b3825;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+
+@media (max-width: 900px) {
+    .grid-kontejner {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    .zaglavlje {
+        grid-column: 1/5;
+        height: 130px;
+    }
+
+    .glavni {
+        grid-row: 2/3;
+        grid-column: 1/5;
+    }
+
+    .sa-strane {
+        grid-row: 3/4;
+        grid-column: 1/5;
+    }
+
+    .vrste {
+        grid-row: 4/5;
+        grid-column: 1/5;
+    }
+
+    .espresso {
+        grid-row: 5/6;
+        grid-column: 1/5;
+    }
+
+    .preporuke {
+        grid-row: 6/7;
+        grid-column: 1/5;
+    }
+
+    .podnozje {
+        grid-row: 7/8;
+        grid-column: 1/5;
+    }
+
+    .kava-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav {
+        position: absolute;
+        width: 100%;
+        left: 0;
+        top: 130px;
+        display: none;
+        z-index: 5;
+    }
+
+    nav ul li {
+        display: block;
+        width: 100%;
+    }
+
+    .meni-dugme {
+        display: block;
+        color: white;
+        font-size: 30px;
+    }
+
+    #checkbox:checked ~ nav {
+        display: block;
+    }
+}
+
+@media (max-width: 550px) {
+    .kava-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .glavni img {
+        height: 200px;
+    }
+
+    .podnozje {
+        display: block;
+        text-align: center;
+    }
+
+    .podnozje a {
+        margin-top: 10px;
+    }
+}
